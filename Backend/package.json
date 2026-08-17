@@ -1,0 +1,25 @@
+{
+  "name": "soulocal-backend",
+  "version": "1.0.0",
+  "description": "SouLocal Grocery App Backend with FCM Push Notifications & Order Status Management",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "firebase-admin": "^13.1.0",
+    "mysql2": "^3.12.0"
+  },
+  "keywords": [
+    "soulocal",
+    "fcm",
+    "grocery",
+    "orders"
+  ],
+  "author": "",
+  "license": "ISC"
+}

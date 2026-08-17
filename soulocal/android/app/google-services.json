@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "702301540249",
+    "project_id": "soulocal-4de67",
+    "storage_bucket": "soulocal-4de67.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702301540249:android:4dc44570a81fca0982cd08",
+        "android_client_info": {
+          "package_name": "com.example.soulocal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABcPlm_83zSMsD6tgaSzPxc16qroJMOM0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
